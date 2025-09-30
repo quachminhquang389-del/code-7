@@ -1,0 +1,1 @@
+powershell -Command "cd react-posts-app; npm run dev"
